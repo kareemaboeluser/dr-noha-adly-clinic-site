@@ -1,4 +1,5 @@
 import React from 'react';
+import linen from './assets/linen.jpg';
 
 const WA = 'https://wa.me/201097095194?text=' + encodeURIComponent('أريد حجز ميعاد في عيادة د. نهى عدلي');
 const TEL = 'tel:+201097095194';
@@ -120,6 +121,23 @@ export function App() {
             ))}
           </ol>
         </section>
+
+        <figure className="n-band" aria-hidden="true">
+          <img src={linen} alt="" width={1280} height={960} loading="lazy" decoding="async" />
+          <svg className="n-band__plate" viewBox="0 0 800 220" preserveAspectRatio="xMidYMid meet" focusable="false">
+            <g fill="none" stroke="#FBF8F2" strokeWidth="1.4" strokeLinecap="round">
+              <path d="M0 50 C120 34 220 66 340 50 S600 34 800 52" />
+              <path d="M0 84 C140 70 240 98 360 84 S620 70 800 86" opacity=".8" />
+              <path d="M0 128 C150 116 260 142 380 128 S640 116 800 130" opacity=".6" />
+              <path d="M0 176 C160 166 270 188 390 176 S650 166 800 178" opacity=".4" />
+              <path d="M300 50 C296 96 304 130 300 176 M470 52 C474 98 466 132 470 178 M600 46 C604 92 596 128 600 174" opacity=".55" />
+              <circle cx="300" cy="50" r="4" fill="#FBF8F2" />
+              <circle cx="470" cy="52" r="4" fill="#FBF8F2" />
+              <circle cx="600" cy="46" r="4" fill="#FBF8F2" />
+            </g>
+          </svg>
+          <figcaption>رسم توضيحي لطبقات الجلد · الخلفية نسيج كتان، من ويكيميديا كومنز (ملكية عامة)</figcaption>
+        </figure>
 
         <section className="n-sec" id="services">
           <p className="n-label" data-reveal><span className="n-num">٠١</span>الخدمات</p>
