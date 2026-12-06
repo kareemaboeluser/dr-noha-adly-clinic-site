@@ -142,13 +142,16 @@
 .n .n-index li.on a{color:var(--accent)}
 
 /* photographic band: CC0 sand plaster, lightened, with a labelled skin cross-section drawn over it */
-.n-band{position:relative;margin:0;aspect-ratio:1000/340;max-height:400px;width:100%;overflow:hidden;background:#d9ccb4}
+.n-band{position:relative;margin:0;aspect-ratio:1000/320;max-height:400px;width:100%;overflow:hidden;background:#d9ccb4}
+.n-pl--m{display:none}
 .n-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .n-band::after{content:"";position:absolute;inset:0;background:rgba(251,248,242,.42)}
 .n-band__plate{position:absolute;inset:0;width:100%;height:100%;z-index:1}
 .n-pl-line{stroke:#3A2414}
-.n-pl-w2{stroke-width:2.2}.n-pl-w1{stroke-width:1.5}.n-pl-w05{stroke-width:.9;stroke:#3A2414}
-.n-pl-lbl{fill:#2A1A0E;font-family:var(--f-d);font-size:25px;letter-spacing:0}
-.n-pl-lbl path{stroke:#3A2414}
-.n-band figcaption{position:absolute;z-index:2;inset-inline:0;bottom:0;padding:8px clamp(18px,5vw,56px);font-size:11.5px;color:#2A1A0E;letter-spacing:.03em}
-@media (max-width:620px){.n-band{aspect-ratio:1000/420}.n-pl-lbl{font-size:36px}}
+.n-pl-w2{stroke-width:2.2}.n-pl-w1{stroke-width:1.4}.n-pl-w05{stroke-width:.9;stroke:#3A2414}.n-pl-w03{stroke-width:.6;stroke:#3A2414}
+.n-pl-lbl{fill:#2A1A0E;font-family:var(--f-d);font-size:23px;letter-spacing:0}
+
+.n-pl-frame{stroke:rgba(58,36,20,.45);stroke-width:1}
+.n-pl-dot circle{fill:#3A2414}
+.n-cap{margin:10px clamp(18px,5vw,56px) 0;font-size:11.5px;color:#6b5a48;letter-spacing:.03em}
+@media (max-width:620px){.n-band{aspect-ratio:720/520;max-height:none}.n-pl--d{display:none}.n-pl--m{display:block}.n-pl-lbl--m{font-size:34px}}
