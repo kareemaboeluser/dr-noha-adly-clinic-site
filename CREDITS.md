@@ -1,7 +1,7 @@
 # Credits
 
-- assets/linen: "Cloth texture.jpg" by Titus Tscharntke, public domain.
-  https://commons.wikimedia.org/wiki/File:Cloth_texture.jpg
-  Used as a background band only. Resized and re-encoded, tinted in CSS.
-- Skin-layer plate: drawn inline SVG in this repo, no external asset.
+- assets/sand: "Cream textured coat finish clean seamless building wall texture.jpg" by Sisters.seamless, CC0.
+  https://commons.wikimedia.org/wiki/File:Cream_textured_coat_finish_clean_seamless_building_wall_texture.jpg
+  Resized and re-encoded; lightened in CSS. Background band only.
+- Skin cross-section: drawn inline SVG in this repo, no external asset.
 - Fonts: Alexandria and IBM Plex Sans Arabic (SIL OFL), self-hosted.
